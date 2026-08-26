@@ -283,11 +283,11 @@ export default function IntroScreen({ onEnter }: IntroScreenProps) {
 
               {/* ── Center: PRIVATE SCREENING ── */}
               <div className="relative z-10 flex-1 flex flex-col items-start justify-center my-2">
-                <h2 className="font-serif font-black text-3xl md:text-4xl leading-tight uppercase"
+                <h2 className="font-serif font-black text-3xl md:text-4xl leading-tight"
                   style={{ color: '#f5e8d5', textShadow: '2px 2px 15px rgba(0,0,0,0.6), 0 0 30px rgba(200,100,100,0.2)', letterSpacing: '0.04em' }}>
-                  PRIVATE SCREENING
+                  Private Screening
                 </h2>
-                <p className="mt-2 text-[11px] tracking-[0.2em] flex items-center gap-2"
+                <p className="mt-2 text-xs tracking-[0.2em] flex items-center gap-2"
                   style={{ color: '#f0d0b8' }}>
                   <Heart size={8} fill="currentColor" className="text-red-400" />
                   A LOVE STORY, JUST FOR US
@@ -361,9 +361,9 @@ export default function IntroScreen({ onEnter }: IntroScreenProps) {
               }}>
               {/* Vertical text: ADMIT ONE */}
               <div className="flex flex-col items-center gap-1">
-                <p className="font-mono text-[8px] tracking-widest text-center"
+                <p className="font-mono text-[10px] tracking-widest text-center"
                   style={{ writingMode: 'vertical-rl', transform: 'rotate(180deg)', color: '#5a2a1a', letterSpacing: '0.15em' }}>
-                  ADMIT ONE • PRIVATE SCREENING • LOVE • ONLY
+                  Admit One · Private Screening
                 </p>
               </div>
 
@@ -382,16 +382,15 @@ export default function IntroScreen({ onEnter }: IntroScreenProps) {
                 </p>
               </div>
 
-              {/* "TAP TO ENTER" hint */}
-              <div className="flex flex-col items-center gap-1">
+              {/* "TAP TO ENTER" hint — horizontal pill button for clear affordance */}
+              <div className="flex flex-col items-center gap-2">
                 <motion.div
                   animate={{ opacity: [0.4, 1, 0.4], scale: [0.9, 1.15, 0.9] }}
                   transition={{ duration: 2.8, repeat: Infinity, ease: 'easeInOut' }}
-                  className="mb-1"
                 >
                   <span
+                    className="font-serif"
                     style={{
-                      fontFamily: 'serif',
                       fontSize: '22px',
                       color: '#8c2a2a',
                       lineHeight: 1,
@@ -402,10 +401,14 @@ export default function IntroScreen({ onEnter }: IntroScreenProps) {
                     ∞
                   </span>
                 </motion.div>
-                <p className="font-mono text-[7px] text-center uppercase tracking-wider"
-                  style={{ color: '#5a2a1a', writingMode: 'vertical-rl', transform: 'rotate(180deg)' }}>
+                <motion.span
+                  animate={{ opacity: [0.6, 1, 0.6] }}
+                  transition={{ duration: 2, repeat: Infinity, ease: 'easeInOut' }}
+                  className="font-mono text-[10px] uppercase tracking-wider px-2 py-1 rounded border border-burgundy-800/60 bg-burgundy-900/30 text-center whitespace-nowrap"
+                  style={{ color: '#5a2a1a' }}
+                >
                   Tap to Enter
-                </p>
+                </motion.span>
               </div>
             </div>
           </div>
@@ -421,7 +424,7 @@ export default function IntroScreen({ onEnter }: IntroScreenProps) {
         {/* Cinematic Credits */}
         <motion.div
           variants={itemVariants}
-          className="mt-10 opacity-30 text-[9px] font-mono tracking-[0.2em] flex flex-col gap-1 text-center uppercase"
+          className="mt-10 opacity-30 text-[11px] font-mono tracking-[0.2em] flex flex-col gap-1 text-center"
           style={{ color: '#c5a880' }}
         >
           <span>Written &amp; Directed by You</span>

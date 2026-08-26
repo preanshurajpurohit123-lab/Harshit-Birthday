@@ -102,7 +102,7 @@ export default function AudioPlayer({ shouldPlay, onPlayStateChange }: AudioPlay
   // Don't render if audio is confirmed unavailable after an error
   // (still render in unknown state so the UI isn't missing on first load)
   return (
-    <div className="fixed bottom-6 right-6 z-50 flex items-center gap-3 rounded-full bg-burgundy-950/80 px-4 py-2 text-gold-200 border border-burgundy-800/40 backdrop-blur-md transition-all duration-300 hover:border-gold-500/40 group">
+    <div className="fixed bottom-8 right-8 z-50 flex items-center gap-3 rounded-full bg-burgundy-950/80 px-4 py-2 text-gold-200 border border-burgundy-800/40 backdrop-blur-md transition-all duration-300 hover:border-gold-500/40 group">
       <button
         onClick={togglePlay}
         className="flex h-8 w-8 items-center justify-center rounded-full bg-burgundy-800 text-cream-100 hover:bg-gold-500 hover:text-burgundy-950 transition-colors"
@@ -139,7 +139,7 @@ export default function AudioPlayer({ shouldPlay, onPlayStateChange }: AudioPlay
             setVolume(v);
             if (v > 0) setIsMuted(false);
           }}
-          className="h-1 w-12 accent-gold-500 cursor-pointer bg-burgundy-900 rounded-lg appearance-none opacity-0 group-hover:opacity-100 md:group-hover:w-16 transition-all duration-300"
+          className="h-1 w-12 accent-gold-500 cursor-pointer rounded-lg appearance-none opacity-0 group-hover:opacity-100 md:group-hover:w-16 transition-all duration-300 audio-slider"
         />
       </div>
       <Music
